@@ -30,7 +30,7 @@ Our apps sit on top of what you already use: your agent CLIs, your repos, your d
 
 ## Around the edges
 
-- **[overcli-flow-registry](https://github.com/overcodelions/overcli-flow-registry)**: shared flows for overcli
+- **[overcli-flow-registry](https://github.com/overcodelions/overcli-flow-registry)**: the public library of ready-made overcli flows, installed in one click
 - **[overcli-avatars](https://github.com/overcodelions/overcli-avatars)**: CC0 portraits for overcli workers
 
 ## Games lab

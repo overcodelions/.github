@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://overcodelions.com"><img src="https://raw.githubusercontent.com/overcodelions/.github/main/profile/logo.png" width="88" alt="codelions"></a>
+  <a href="https://overcodelions.com"><img src="https://raw.githubusercontent.com/overcodelions/.github/main/profile/logo-edge.png" width="88" alt="codelions"></a>
 </p>
 
 <h1 align="center">codelions</h1>

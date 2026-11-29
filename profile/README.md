@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://overcodelions.com"><img src="https://overcodelions.com/assets/icon.png" width="72" alt="codelions"></a>
+  <a href="https://overcodelions.com"><img src="https://raw.githubusercontent.com/overcodelions/.github/main/profile/logo.png" width="88" alt="codelions"></a>
 </p>
 
 <h1 align="center">codelions</h1>
@@ -20,7 +20,7 @@ Our apps sit on top of what you already use: your agent CLIs, your repos, your d
 
 ## The apps
 
-| | What it does |
+| App | What it does |
 |---|---|
 | **[overcli](https://github.com/overcodelions/overcli)** | One window for claude, codex, gemini, ollama and copilot, with conversations, diffs, git worktrees and usage stats. |
 | **[overgit](https://github.com/overcodelions/overgit)** | A multi-repo git client. Workspaces group repos; worksets track tickets that span repos. It never writes inside `.git`. |
